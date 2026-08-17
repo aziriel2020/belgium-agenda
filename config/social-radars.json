@@ -1,0 +1,367 @@
+{
+  "version": "18.6.4-total-radar",
+  "generatedAt": "2026-08-17",
+  "principle": "Public/direct sources are collectible. Login/API-gated networks are watch/query targets and are never counted as productive without an authenticated adapter.",
+  "hashtags": [
+    "#brussels",
+    "#bruxelles",
+    "#brussel",
+    "#bxl",
+    "#brusselsevents",
+    "#bruxellesevents",
+    "#brusselagenda",
+    "#brusselsagenda",
+    "#brusselsnightlife",
+    "#brusselsbynight",
+    "#brusselsparty",
+    "#brusselsopenair",
+    "#brusselsafterwork",
+    "#brusselsrooftop",
+    "#brusselsmusic",
+    "#brusselsconcert",
+    "#concertbruxelles",
+    "#brusselsart",
+    "#brusselsexpo",
+    "#brusselsfood",
+    "#brusselssocial",
+    "#expatsinbrussels",
+    "#erasmusbrussels",
+    "#studentbrussels",
+    "#meetnewpeoplebrussels",
+    "#internationalbrussels",
+    "#brusselsweekend",
+    "#brusselstoday",
+    "#sortirbruxelles",
+    "#sortirabruxelles",
+    "#uitinbrussel",
+    "#uitbrussel",
+    "#feestbrussel",
+    "#whattodobrussels",
+    "#whatodoinbrussels",
+    "#summerinbrussels",
+    "#belgiumevents",
+    "#belgiumevent",
+    "#belgiumnightlife",
+    "#belgiumfestival",
+    "#brusselsculture",
+    "#brusselstheatre",
+    "#brusselstheater",
+    "#brusselsdance",
+    "#brusselsunderground",
+    "#brusselscommunity",
+    "#brusselsmarket",
+    "#brusselsmarkets",
+    "#brusselsfree",
+    "#brusselsfamily",
+    "#ixelles",
+    "#elsene",
+    "#saintgilles",
+    "#sintgillis",
+    "#schaerbeek",
+    "#schaarbeek",
+    "#molenbeek",
+    "#etterbeek",
+    "#marolles",
+    "#dansaert",
+    "#flagey",
+    "#europeanquarter",
+    "#euquarter",
+    "#tourandtaxis"
+  ],
+  "queries": [
+    "Brussels event tonight",
+    "Bruxelles événement ce soir",
+    "Brussel evenement vanavond",
+    "Brussels open air",
+    "Brussels afterwork",
+    "Brussels rooftop",
+    "Brussels free event",
+    "Brussels meetup tonight",
+    "Brussels expat event",
+    "Brussels student party",
+    "Brussels language exchange",
+    "Brussels flea market",
+    "Brussels vernissage",
+    "Brussels popup",
+    "Brussels secret party",
+    "Brussels jam session",
+    "Brussels workshop",
+    "Brussels board games",
+    "Brussels running club",
+    "Brussels queer event",
+    "Brussels tech meetup",
+    "Brussels embassy event",
+    "Brussels university event",
+    "Brussels cultural institute event",
+    "Brussels embassy cultural event",
+    "KVS Brussels event",
+    "Kaaitheater Brussels event",
+    "Korean Cultural Center Brussels event",
+    "Polish Institute Brussels event",
+    "Instituto Cervantes Brussels event",
+    "Ixelles event tonight",
+    "Saint-Gilles Brussels event",
+    "Schaerbeek event Brussels",
+    "Molenbeek event tonight",
+    "Etterbeek event Brussels",
+    "Flagey event tonight",
+    "Dansaert event tonight",
+    "Marolles Brussels event",
+    "European Quarter Brussels networking event",
+    "Tour & Taxis event today",
+    "Brussels community dinner",
+    "Brussels open mic",
+    "Brussels comedy night",
+    "Brussels quiz night",
+    "Brussels salsa social",
+    "Brussels bachata social",
+    "Brussels techno tonight",
+    "Brussels house music tonight",
+    "Brussels vinyl night",
+    "Brussels art opening tonight",
+    "Brussels gallery opening",
+    "Brussels book launch",
+    "Brussels makers market",
+    "Brussels vintage market",
+    "Brussels food market",
+    "Brussels spontaneous meetup",
+    "Brussels international dinner",
+    "Brussels coworking event",
+    "Brussels founders meetup",
+    "Brussels NGO event",
+    "Brussels EU policy event",
+    "Brussels cultural centre event",
+    "ESN VUB Brussels event",
+    "ESN ULB Brussels event",
+    "BeCentral Brussels event",
+    "StartLab Brussels event",
+    "sustAIn Brussels event",
+    "Brussels startup networking tonight",
+    "Brussels AI meetup",
+    "Brussels Erasmus party tonight"
+  ],
+  "accounts": [
+    {
+      "platform": "instagram",
+      "handle": "agendabyvisitbrussels",
+      "mode": "api-optional",
+      "topic": "official agenda"
+    },
+    {
+      "platform": "instagram",
+      "handle": "kioskradio",
+      "mode": "api-optional",
+      "topic": "music/nightlife"
+    },
+    {
+      "platform": "instagram",
+      "handle": "c12space",
+      "mode": "api-optional",
+      "topic": "club"
+    },
+    {
+      "platform": "instagram",
+      "handle": "fusebrussels",
+      "mode": "api-optional",
+      "topic": "club"
+    },
+    {
+      "platform": "instagram",
+      "handle": "spaak.collective",
+      "mode": "api-optional",
+      "topic": "community/nightlife"
+    },
+    {
+      "platform": "instagram",
+      "handle": "outliers.bxl",
+      "mode": "api-optional",
+      "topic": "community"
+    },
+    {
+      "platform": "instagram",
+      "handle": "rougerunclub",
+      "mode": "api-optional",
+      "topic": "sports/social"
+    },
+    {
+      "platform": "instagram",
+      "handle": "urbansessions.official",
+      "mode": "api-optional",
+      "topic": "urban culture"
+    },
+    {
+      "platform": "instagram",
+      "handle": "kulturabrussels",
+      "mode": "api-optional",
+      "topic": "nightlife"
+    },
+    {
+      "platform": "instagram",
+      "handle": "afrobasebrussels",
+      "mode": "api-optional",
+      "topic": "nightlife"
+    },
+    {
+      "platform": "instagram",
+      "handle": "checkcheckcheck",
+      "mode": "api-optional",
+      "topic": "nightlife"
+    },
+    {
+      "platform": "instagram",
+      "handle": "madamemoustachebrussels",
+      "mode": "api-optional",
+      "topic": "nightlife"
+    },
+    {
+      "platform": "x",
+      "handle": "BRUZZbe",
+      "mode": "x-api-optional",
+      "topic": "local news/events"
+    },
+    {
+      "platform": "x",
+      "handle": "BrusselsTimes",
+      "mode": "x-api-optional",
+      "topic": "local news/events"
+    },
+    {
+      "platform": "x",
+      "handle": "atomium",
+      "mode": "x-api-optional",
+      "topic": "venue"
+    },
+    {
+      "platform": "x",
+      "handle": "EUNIC_Brussels",
+      "mode": "x-api-optional",
+      "topic": "European cultural institutes/events"
+    },
+    {
+      "platform": "x",
+      "handle": "lamadeleinebe",
+      "mode": "x-api-optional",
+      "topic": "concert venue/events"
+    },
+    {
+      "platform": "x",
+      "handle": "swbru",
+      "mode": "x-api-optional",
+      "topic": "startup/community events"
+    },
+    {
+      "platform": "x",
+      "handle": "parlimagevents",
+      "mode": "x-api-optional",
+      "topic": "EU policy/public affairs events"
+    },
+    {
+      "platform": "x",
+      "handle": "QEDBrussels",
+      "mode": "x-api-optional",
+      "topic": "talks/community events"
+    },
+    {
+      "platform": "x",
+      "handle": "UNinBrussels",
+      "mode": "x-api-optional",
+      "topic": "UN/international events"
+    },
+    {
+      "platform": "instagram",
+      "handle": "esnulbbrussels",
+      "mode": "api-optional",
+      "topic": "international students/ESN events"
+    }
+  ],
+  "groups": [
+    {
+      "platform": "facebook",
+      "name": "EuroMeet Brussels",
+      "url": "https://www.facebook.com/groups/euromeet",
+      "mode": "login-gated-watch"
+    },
+    {
+      "platform": "facebook",
+      "name": "Expats living & working in Brussels",
+      "url": "https://www.facebook.com/groups/expats.living.and.working.in.brussels/",
+      "mode": "login-gated-watch"
+    },
+    {
+      "platform": "facebook",
+      "name": "Où sortir ce soir à Bruxelles",
+      "url": "https://www.facebook.com/groups/1635633216683364/",
+      "mode": "login-gated-watch"
+    },
+    {
+      "platform": "facebook",
+      "name": "BrusselsTogether",
+      "url": "https://www.facebook.com/groups/BrusselsTogether",
+      "mode": "login-gated-watch"
+    },
+    {
+      "platform": "facebook",
+      "name": "International Students @ VUB",
+      "url": "https://www.facebook.com/groups/vubinternationalstudents",
+      "mode": "login-gated-watch"
+    },
+    {
+      "platform": "facebook",
+      "name": "Life in Belgium",
+      "url": "https://www.facebook.com/groups/life.in.belgium/",
+      "mode": "login-gated-watch"
+    }
+  ],
+  "directSocial": [
+    {
+      "platform": "telegram",
+      "name": "Brussels BlaBla Events",
+      "url": "https://t.me/+vO0CNez2RGc3YjM0",
+      "preview": "https://t.me/s/BrusselsBlaBlaEvents"
+    },
+    {
+      "platform": "telegram",
+      "name": "Belgium events and upcoming news",
+      "url": "https://t.me/belgiumeventsandnews",
+      "preview": "https://t.me/s/belgiumeventsandnews"
+    },
+    {
+      "platform": "telegram",
+      "name": "Belgium — News. Events. Trends.",
+      "url": "https://t.me/belgium",
+      "preview": "https://t.me/s/belgium"
+    },
+    {
+      "platform": "telegram",
+      "name": "BEB EthCC Brussels",
+      "url": "https://t.me/BEB_EthCC_Brussels",
+      "preview": "https://t.me/s/BEB_EthCC_Brussels"
+    },
+    {
+      "platform": "telegram",
+      "name": "Belgisch-Buffet-Belge",
+      "url": "https://t.me/belgischbuffetbelge",
+      "preview": "https://t.me/s/belgischbuffetbelge"
+    },
+    {
+      "platform": "telegram",
+      "name": "IngressFS.BE",
+      "url": "https://t.me/ingressfsbe",
+      "preview": "https://t.me/s/ingressfsbe"
+    }
+  ],
+  "optionalAdapters": [
+    {
+      "id": "x-recent-search",
+      "env": "X_BEARER_TOKEN",
+      "mode": "official-api",
+      "enabledWhen": "token-present"
+    },
+    {
+      "id": "meta-social",
+      "env": "META_ACCESS_TOKEN",
+      "mode": "official-api",
+      "enabledWhen": "token-present"
+    }
+  ]
+}

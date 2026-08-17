@@ -1,0 +1,16 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const r=JSON.parse(fs.readFileSync(new URL('../config/social-radars.json',import.meta.url),'utf8'));
+assert.ok(r.hashtags.length>=30);
+assert.ok(r.queries.length>=20);
+assert.ok(r.accounts.some(x=>x.platform==='instagram'&&x.handle==='kioskradio'));
+assert.ok(r.accounts.some(x=>x.platform==='x'));
+assert.ok(r.groups.some(x=>x.platform==='facebook'));
+assert.ok(r.directSocial.length>=5);
+assert.ok(r.optionalAdapters.some(x=>x.id==='x-recent-search'));
+const sources=JSON.parse(fs.readFileSync(new URL('../config/sources.generated.json',import.meta.url),'utf8'));
+for(const s of sources.filter(x=>/facebook\.com|instagram\.com/i.test(x.url||''))) assert.equal(s.access,'protected',`${s.id} must not be counted as directly runnable`);
+assert.ok(sources.some(x=>x.id==='xceed'&&x.access==='direct'));
+assert.ok(sources.some(x=>x.id==='resident-advisor'&&x.access==='direct'));
+assert.ok(sources.some(x=>x.id==='uit-brussels'&&x.access==='direct'));
+console.log('SOCIAL RADAR QA PASS',{hashtags:r.hashtags.length,queries:r.queries.length,accounts:r.accounts.length,groups:r.groups.length,directSocial:r.directSocial.length,sources:sources.length});

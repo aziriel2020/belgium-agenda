@@ -1,0 +1,29 @@
+{
+  "version": "18.6.5-total-radar-final",
+  "sources": {
+    "registered": 655,
+    "direct": 139,
+    "public": 418,
+    "protected": 64,
+    "watch": 34,
+    "runnable": 557
+  },
+  "socialRadar": {
+    "hashtags": 64,
+    "semanticQueries": 70,
+    "priorityAccounts": 22,
+    "facebookGroupsWatch": 6,
+    "directPublicSocial": 6
+  },
+  "diagnostics": [
+    "/source-health.html",
+    "/social-radar.html"
+  ],
+  "notes": [
+    "Only direct/public sources are executable and eligible to be reported productive.",
+    "Protected/watch sources are never counted productive without valid authenticated access.",
+    "X recent-search automation is optional and requires X_BEARER_TOKEN.",
+    "Facebook/Instagram login-gated targets are watch targets, not falsely reported as scraped.",
+    "Source health is audited in batches to avoid a single long Vercel Function timeout."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "sortir-be-v18-vercel",
+  "private": true,
+  "version": "18.6.5-total-radar-final",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "qa": "python qa/run_qa.py",
+    "build": "node scripts/build-vercel.mjs",
+    "vercel:preview": "vercel deploy",
+    "vercel:prod": "vercel deploy --prod",
+    "qa:filter-scroll": "python qa/filter-scroll-regression.py",
+    "sources:recover": "node tools/extract-source-config.mjs",
+    "qa:sources": "node qa/source-engine-regression.mjs",
+    "qa:total": "node qa/source-engine-regression.mjs && node qa/social-radar-regression.mjs && python qa/run_render_qa.py && python qa/mobile-map-shell-v18_2-regression.py && python qa/filter-scroll-regression.py"
+  }
+}
